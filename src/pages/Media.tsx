@@ -3,6 +3,7 @@ import { Section } from '../components/Section';
 import { newsArticles } from '../data/mockData';
 import { Calendar, Tag, ArrowRight, Play, FileText } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import foodBankImg from '../assets/national-community-food-bank.jpg';
 
 export const Media = () => {
   return (
@@ -17,7 +18,7 @@ export const Media = () => {
         >
           <div className="aspect-[21/9] w-full">
             <img
-              src="https://picsum.photos/seed/media-feat/1600/700"
+              src={foodBankImg}
               alt="Featured News"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
               
@@ -28,14 +29,14 @@ export const Media = () => {
               <div className="flex items-center gap-4 mb-6">
                 <span className="px-4 py-1 bg-accent text-white text-xs font-bold uppercase tracking-widest rounded-full">Featured</span>
                 <span className="text-white/70 text-sm flex items-center gap-2">
-                  <Calendar size={14} /> March 20, 2024
+                  <Calendar size={14} /> April 7, 2026
                 </span>
               </div>
               <h2 className="text-3xl md:text-5xl font-serif text-white mb-6 leading-tight">
-                Empowering the Next Generation: NAFOWA Youth Summit Highlights
+                NAFOWA PRESIDENT ATTENDS LAUNCH OF COMMUNITY FOOD BANK TRUST FUND IN ABUJA
               </h2>
               <p className="text-white/80 text-lg mb-8 line-clamp-2">
-                The annual youth summit brought together over 500 young leaders from across the country to discuss innovation, leadership, and community service.
+                The National President of the Nigerian Air Force Officers' Wives Association (NAFOWA), Mrs. Ngozi Aneke, on Thursday...
               </p>
               <Link to="#" className="inline-flex items-center gap-2 text-accent font-bold hover:gap-4 transition-all">
                 Read Full Story <ArrowRight size={20} />
@@ -93,24 +94,35 @@ export const Media = () => {
             <p className="text-secondary-text">Watch our impact stories and event highlights.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
-            {[1, 2].map((i) => (
-              <div key={i} className="relative aspect-video rounded-3xl overflow-hidden group cursor-pointer">
-                <img
-                  src={`https://picsum.photos/seed/video${i}/800/450`}
-                  alt="Video Thumbnail"
-                  className="w-full h-full object-cover"
-                  
-                />
-                <div className="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors flex items-center justify-center">
-                  <div className="w-20 h-20 bg-accent rounded-full flex items-center justify-center text-white shadow-2xl group-hover:scale-110 transition-transform">
-                    <Play size={32} fill="currentColor" />
-                  </div>
-                </div>
-                <div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black/80 to-transparent">
-                  <h4 className="text-white font-serif text-xl">NAFOWA Anniversary Documentary</h4>
-                </div>
+            <div className="relative aspect-video rounded-3xl overflow-hidden group bg-black/5">
+              <iframe 
+                src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fweb.facebook.com%2Freel%2F1646033716851833&show_text=false" 
+                className="absolute top-0 left-0 w-full h-full"
+                style={{ border: 'none', overflow: 'hidden' }} 
+                scrolling="no" 
+                frameBorder="0" 
+                allowFullScreen={true} 
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+              ></iframe>
+              <div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black/80 to-transparent pointer-events-none">
+                <h4 className="text-white font-serif text-xl">World Autism Awareness Day</h4>
               </div>
-            ))}
+            </div>
+            
+            <div className="relative aspect-video rounded-3xl overflow-hidden group bg-black/5">
+              <iframe 
+                src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fweb.facebook.com%2Freel%2F1947409182861962&show_text=false" 
+                className="absolute top-0 left-0 w-full h-full"
+                style={{ border: 'none', overflow: 'hidden' }} 
+                scrolling="no" 
+                frameBorder="0" 
+                allowFullScreen={true} 
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+              ></iframe>
+              <div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black/80 to-transparent pointer-events-none">
+                <h4 className="text-white font-serif text-xl">NAFOWA Medical & Humanitarian Outreach</h4>
+              </div>
+            </div>
           </div>
         </div>
       </Section>

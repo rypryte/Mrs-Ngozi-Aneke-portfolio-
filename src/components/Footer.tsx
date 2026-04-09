@@ -15,7 +15,6 @@ export const Footer = () => {
                   src={new URL('../assets/ngozi-aneke-logo.png', import.meta.url).href} 
                   alt="Mrs Ngozi Aneke" 
                   className="h-full w-full object-contain object-top opacity-90 scale-110" 
-                  
                 />
               </div>
               <div className="flex flex-col">
@@ -25,22 +24,61 @@ export const Footer = () => {
                 </span>
               </div>
             </Link>
+
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs font-light">
               Dedicated to the empowerment of women and youth in military communities through sustainable initiatives and compassionate leadership.
             </p>
+            
+            {/* Social Icons - Fixed for external links */}
             <div className="flex space-x-5">
-              {[Facebook, Twitter, Instagram, Linkedin].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-10 h-10 rounded-xl border border-white/10 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-500"
-                >
-                  <Icon size={18} />
-                </a>
-              ))}
+              
+              {/* Facebook - Official NAFOWA Page */}
+              <a
+  href="https://www.facebook.com/nafowasec"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="w-10 h-10 rounded-xl border border-white/10 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-500 cursor-pointer relative z-10"
+  aria-label="NAFOWA on Facebook"
+>
+  <Facebook size={18} />
+</a>
+
+              {/* Twitter / X - Replace # when you have the link */}
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-xl border border-white/10 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-500"
+                aria-label="Twitter / X"
+              >
+                <Twitter size={18} />
+              </a>
+
+              {/* Instagram - Replace # when you have the link */}
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-xl border border-white/10 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-500"
+                aria-label="Instagram"
+              >
+                <Instagram size={18} />
+              </a>
+
+              {/* LinkedIn - Replace # when you have the link */}
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-xl border border-white/10 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-500"
+                aria-label="LinkedIn"
+              >
+                <Linkedin size={18} />
+              </a>
             </div>
           </div>
 
+          {/* Quick Links, Initiatives, and Contact sections remain the same */}
           <div>
             <h4 className="text-lg font-serif font-semibold mb-6">Quick Links</h4>
             <ul className="space-y-4">
