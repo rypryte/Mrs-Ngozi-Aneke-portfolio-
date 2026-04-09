@@ -1,4 +1,5 @@
 import React from 'react';
+import { jsx as _jsx } from 'react/jsx-runtime';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 import { Layout } from './layouts/Layout';
